@@ -1,9 +1,8 @@
-import { useEffect, useRef, useState, type ChangeEvent, type PointerEvent } from 'react'
+import { useEffect, useRef, useState, type PointerEvent } from 'react'
 import { AnimatePresence, motion } from 'framer-motion'
 import {
-  ArrowDown, ArrowLeft, ArrowRight, ArrowUp, AudioLines, BookHeart, Check,
-  Heart, ImagePlus, Mail, Menu, Mic, Music2, Pause, Play, Scissors,
-  Sparkles, Volume2, VolumeX, X,
+  ArrowDown, ArrowRight, ArrowUp, BookHeart, Check, Heart, Mail, Menu, Mic,
+  Scissors, Sparkles, X,
 } from 'lucide-react'
 import { config } from './config'
 
@@ -75,8 +74,6 @@ const tamilLetter = `என் அன்பான என் அவளுக்�
 
 என்றும் அன்புடன். ❤️`
 
-type GalleryPhoto = { src: string; caption: string; id: string }
-
 function SectionHeading({ eyebrow, title, tamil }: { eyebrow?: string; title: string; tamil?: string }) {
   return <div className="section-heading">
     {eyebrow && <span className="eyebrow">{eyebrow}</span>}
@@ -103,13 +100,67 @@ function TypewriterText({ text, className = '' }: { text: string; className?: st
   return <p className={`typewriter-text ${className}`} aria-label={text}>{visibleText}<span aria-hidden="true">▍</span></p>
 }
 
+function TeddyPairArt() {
+  return <svg className="teddy-pair-art" viewBox="0 0 360 420" role="img" aria-label="Two sweet teddy bears wearing modest outfits and sitting together under a crescent moon">
+    <path d="M267 91a34 34 0 1 1-32-43 27 27 0 1 0 32 43" fill="#a47764" opacity=".72" />
+    <path d="m98 119 3 7 7 3-7 3-3 7-3-7-7-3 7-3zM270 165l2 5 5 2-5 2-2 5-2-5-5-2 5-2zM76 217l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#76518b" />
+    <ellipse cx="180" cy="357" rx="112" ry="14" fill="#6b422f" opacity=".1" />
+    <g className="teddy-left">
+      <circle cx="84" cy="111" r="17" fill="#b68e70" /><circle cx="155" cy="111" r="17" fill="#b68e70" />
+      <circle cx="84" cy="111" r="8" fill="#d8a0a8" /><circle cx="155" cy="111" r="8" fill="#d8a0a8" />
+      <path d="M79 238c7-31 20-44 41-44s34 13 41 44l12 83c-33 17-73 17-106 0z" fill="#c8b6e2" stroke="#76518b" strokeWidth="3" />
+      <path d="M79 250c-16 5-25 17-22 31 3 12 16 15 28 8l17-18M161 250c16 5 25 17 22 31-3 12-16 15-28 8l-17-18" fill="none" stroke="#b68e70" strokeLinecap="round" strokeWidth="15" />
+      <ellipse cx="97" cy="322" rx="27" ry="15" fill="#b68e70" stroke="#765b49" strokeWidth="2" /><ellipse cx="143" cy="322" rx="27" ry="15" fill="#b68e70" stroke="#765b49" strokeWidth="2" />
+      <path d="M71 125c0-42 18-65 49-65s49 23 49 65c0 32-17 53-49 57-32-4-49-25-49-57z" fill="#a98bc4" stroke="#76518b" strokeWidth="3" />
+      <path d="M87 129c0-30 12-47 33-47s33 17 33 47v12c0 23-13 37-33 37s-33-14-33-37z" fill="#d2b292" stroke="#8d6a56" strokeWidth="2" />
+      <path d="M77 122c5-30 21-48 43-48s38 18 43 48" fill="none" stroke="#e9ddf1" strokeLinecap="round" strokeWidth="4" />
+      <path d="M101 133c3-4 7-4 10 0M129 133c3-4 7-4 10 0" fill="none" stroke="#59483f" strokeLinecap="round" strokeWidth="3" />
+      <ellipse cx="92" cy="146" rx="6" ry="3" fill="#d98baa" opacity=".55" /><ellipse cx="148" cy="146" rx="6" ry="3" fill="#d98baa" opacity=".55" />
+      <ellipse cx="120" cy="148" rx="12" ry="9" fill="#ead8ca" /><path d="m117 146 3-2 3 2-3 4zM120 151c-2 3-5 3-7 1M120 151c2 3 5 3 7 1" fill="none" stroke="#76518b" strokeLinecap="round" strokeWidth="2" />
+      <path d="M99 271c10 8 32 8 42 0M120 280v30" fill="none" stroke="#fff8f3" strokeOpacity=".85" strokeWidth="3" />
+    </g>
+    <g className="teddy-right">
+      <circle cx="207" cy="111" r="17" fill="#9a7158" /><circle cx="278" cy="111" r="17" fill="#9a7158" />
+      <circle cx="207" cy="111" r="8" fill="#d8a0a8" /><circle cx="278" cy="111" r="8" fill="#d8a0a8" />
+      <path d="M201 238c7-31 20-44 41-44s34 13 41 44l12 83c-33 17-73 17-106 0z" fill="#a47764" stroke="#6b422f" strokeWidth="3" />
+      <path d="M201 250c-16 5-25 17-22 31 3 12 16 15 28 8l17-18M283 250c16 5 25 17 22 31-3 12-16 15-28 8l-17-18" fill="none" stroke="#9a7158" strokeLinecap="round" strokeWidth="15" />
+      <ellipse cx="219" cy="322" rx="27" ry="15" fill="#9a7158" stroke="#6b422f" strokeWidth="2" /><ellipse cx="265" cy="322" rx="27" ry="15" fill="#9a7158" stroke="#6b422f" strokeWidth="2" />
+      <path d="M193 125c0-42 18-65 49-65s49 23 49 65c0 32-17 53-49 57-32-4-49-25-49-57z" fill="#c9a583" stroke="#6b422f" strokeWidth="3" />
+      <path d="M193 111c3-33 20-51 49-51s46 18 49 51c-24-9-74-9-98 0z" fill="#6b422f" />
+      <path d="M212 72c10-8 30-8 40 0" fill="none" stroke="#d8a0a8" strokeLinecap="round" strokeWidth="3" />
+      <path d="M215 133c3-4 7-4 10 0M243 133c3-4 7-4 10 0" fill="none" stroke="#59483f" strokeLinecap="round" strokeWidth="3" />
+      <ellipse cx="206" cy="146" rx="6" ry="3" fill="#d98baa" opacity=".5" /><ellipse cx="262" cy="146" rx="6" ry="3" fill="#d98baa" opacity=".5" />
+      <ellipse cx="234" cy="148" rx="12" ry="9" fill="#ead8ca" /><path d="m231 146 3-2 3 2-3 4zM234 151c-2 3-5 3-7 1M234 151c2 3 5 3 7 1" fill="none" stroke="#6b422f" strokeLinecap="round" strokeWidth="2" />
+      <path d="M213 271c10 8 32 8 42 0M234 280v30" fill="none" stroke="#f7eee5" strokeOpacity=".8" strokeWidth="3" />
+    </g>
+    <path d="M165 246c4-6 12-6 16 0 4-6 12-6 16 0 7 11-16 25-16 25s-23-14-16-25z" fill="#76518b" stroke="#fff8f3" strokeWidth="2" />
+    <path d="M120 290v13M234 290v13" stroke="#fff8f3" strokeLinecap="round" strokeWidth="2" opacity=".8" />
+  </svg>
+}
+
+function CoupleSilhouette() {
+  return <svg className="couple-silhouette" viewBox="0 0 280 180" role="img" aria-label="A gentle, faceless illustration of a modestly dressed couple beneath a crescent moon">
+    <path d="M38 169V77C38 34 78 8 140 8s102 26 102 69v92" fill="none" stroke="#c8b6e2" strokeOpacity=".35" strokeWidth="2" />
+    <path d="M220 42a21 21 0 1 1-20-29 17 17 0 1 0 20 29" fill="#e1c59c" />
+    <path d="m73 47 2 6 6 2-6 2-2 6-2-6-6-2 6-2zM200 78l2 5 5 2-5 2-2 5-2-5-5-2 5-2z" fill="#f3d9b4" />
+    <path d="M78 151h124" stroke="#c8b6e2" strokeLinecap="round" strokeWidth="5" />
+    <path d="M104 146c1-32 11-49 28-49s27 17 28 49l10 14H94z" fill="#c8b6e2" />
+    <path d="M99 100c-3-29 9-44 33-44s36 15 33 44c-9-12-19-16-33-16s-24 4-33 16z" fill="#76518b" />
+    <path d="M103 101c5-17 16-25 29-25s24 8 29 25v8c0 13-12 22-29 22s-29-9-29-22z" fill="#d8c6b6" />
+    <path d="M172 145c1-27 10-42 25-42s24 15 25 42l8 15h-66z" fill="#a47764" />
+    <circle cx="197" cy="80" r="18" fill="#b68e70" />
+    <path d="M177 77c3-16 10-24 20-24s17 8 20 24c-10-4-30-4-40 0z" fill="#6b422f" />
+    <path d="M112 145c9-7 20-8 30-3l11 8M178 140l-17 9" fill="none" stroke="#d8c6b6" strokeLinecap="round" strokeWidth="7" />
+    <path d="M141 151c4-5 10-5 14 0 4-5 10-5 14 0 5 8-14 18-14 18s-19-10-14-18z" fill="#d8a0a8" />
+  </svg>
+}
+
 function App() {
   const [intro, setIntro] = useState(true)
   const [introDone, setIntroDone] = useState(false)
   const [menuOpen, setMenuOpen] = useState(false)
   const [scrolled, setScrolled] = useState(0)
   const [activeSection, setActiveSection] = useState('home')
-  const [portrait, setPortrait] = useState('')
   const [openedGifts, setOpenedGifts] = useState<number[]>([])
   const [dragOrigin, setDragOrigin] = useState<{ index: number; x: number } | null>(null)
   const [bottleOpen, setBottleOpen] = useState(false)
@@ -123,27 +174,11 @@ function App() {
   const [letterOpen, setLetterOpen] = useState(false)
   const [dua, setDua] = useState(false)
   const [finalRevealed, setFinalRevealed] = useState(false)
-  const [photos, setPhotos] = useState<GalleryPhoto[]>([])
-  const [lightbox, setLightbox] = useState<number | null>(null)
   const [timeline, setTimeline] = useState(config.timeline)
   const [timelineDraft, setTimelineDraft] = useState({ date: '', title: '', note: '' })
-  const [musicSource, setMusicSource] = useState('')
-  const [voiceSource, setVoiceSource] = useState('')
-  const [playing, setPlaying] = useState(false)
-  const [muted, setMuted] = useState(false)
-  const [soundEffects, setSoundEffects] = useState(false)
-  const [volume, setVolume] = useState(0.65)
-  const [musicProgress, setMusicProgress] = useState(0)
-  const [showMusic, setShowMusic] = useState(false)
   const [micStatus, setMicStatus] = useState('')
-  const fileInput = useRef<HTMLInputElement>(null)
-  const audioRef = useRef<HTMLAudioElement>(null)
-  const voiceRef = useRef<HTMLAudioElement>(null)
   const micStreamRef = useRef<MediaStream | null>(null)
-  const soundContextRef = useRef<AudioContext | null>(null)
   const cakeKnifeOrigin = useRef<number | null>(null)
-  const objectUrlsRef = useRef(new Set<string>())
-  const typeTimer = useRef<number | undefined>(undefined)
   const [knifeOffset, setKnifeOffset] = useState(0)
 
   const birthdayNow = new Date()
@@ -167,11 +202,7 @@ function App() {
   }, [])
 
   useEffect(() => () => {
-    window.clearInterval(typeTimer.current)
     micStreamRef.current?.getTracks().forEach((track) => track.stop())
-    if (soundContextRef.current) void soundContextRef.current.close()
-    objectUrlsRef.current.forEach((source) => URL.revokeObjectURL(source))
-    objectUrlsRef.current.clear()
   }, [])
 
   useEffect(() => {
@@ -180,88 +211,13 @@ function App() {
     return () => window.clearTimeout(timer)
   }, [intro, introDone])
 
-  useEffect(() => {
-    const audio = audioRef.current
-    if (audio) audio.volume = muted ? 0 : volume
-  }, [volume, muted])
-
-  function choosePortrait(event: ChangeEvent<HTMLInputElement>) {
-    const file = event.target.files?.[0]
-    if (file) {
-      const source = URL.createObjectURL(file)
-      objectUrlsRef.current.add(source)
-      setPortrait(source)
-    }
-  }
-
-  function choosePhotos(event: ChangeEvent<HTMLInputElement>) {
-    const files = Array.from(event.target.files ?? []).filter((file) => file.type.startsWith('image/'))
-    setPhotos((previous) => [...previous, ...files.map((file) => {
-      const source = URL.createObjectURL(file)
-      objectUrlsRef.current.add(source)
-      return { src: source, caption: '', id: `${file.name}-${file.lastModified}-${Math.random()}` }
-    })])
-    event.target.value = ''
-  }
-
-  function handleAudio(event: ChangeEvent<HTMLInputElement>, type: 'music' | 'voice') {
-    const file = event.target.files?.[0]
-    if (!file) return
-    const source = URL.createObjectURL(file)
-    objectUrlsRef.current.add(source)
-    if (type === 'music') {
-      if (musicSource) {
-        URL.revokeObjectURL(musicSource)
-        objectUrlsRef.current.delete(musicSource)
-      }
-      setMusicSource(source)
-      setPlaying(false)
-    } else {
-      if (voiceSource) {
-        URL.revokeObjectURL(voiceSource)
-        objectUrlsRef.current.delete(voiceSource)
-      }
-      setVoiceSource(source)
-    }
-    event.target.value = ''
-  }
-
   function scrollTo(id: string) {
     document.getElementById(id)?.scrollIntoView({ behavior: 'smooth' })
     setMenuOpen(false)
   }
 
-  function playEffect(kind: 'gift' | 'bottle' | 'letter' | 'candle' | 'blow' | 'cut' | 'celebrate') {
-    if (!soundEffects) return
-    const frequencies: Record<typeof kind, number[]> = {
-      gift: [740, 988], bottle: [587, 784], letter: [523, 659], candle: [784],
-      blow: [392, 330], cut: [659, 784], celebrate: [523, 659, 784, 1047],
-    }
-    const context = soundContextRef.current ?? new AudioContext()
-    soundContextRef.current = context
-    void context.resume()
-    const now = context.currentTime
-    frequencies[kind].forEach((frequency, index) => {
-      const start = now + index * 0.09
-      const oscillator = context.createOscillator()
-      const gain = context.createGain()
-      oscillator.type = 'sine'
-      oscillator.frequency.setValueAtTime(frequency, start)
-      gain.gain.setValueAtTime(0.0001, start)
-      gain.gain.exponentialRampToValueAtTime(0.035, start + 0.018)
-      gain.gain.exponentialRampToValueAtTime(0.0001, start + 0.22)
-      oscillator.connect(gain)
-      gain.connect(context.destination)
-      oscillator.start(start)
-      oscillator.stop(start + 0.23)
-    })
-  }
-
   function cutRibbon(index: number) {
-    if (!openedGifts.includes(index)) {
-      playEffect('gift')
-      setOpenedGifts((current) => [...current, index])
-    }
+    if (!openedGifts.includes(index)) setOpenedGifts((current) => [...current, index])
   }
 
   function onScissorsDown(event: PointerEvent<HTMLButtonElement>, index: number) {
@@ -276,13 +232,11 @@ function App() {
 
   function toggleCandle(index: number) {
     if (candlesBlown) return
-    if (!litCandles.includes(index)) playEffect('candle')
     setLitCandles((current) => current.includes(index) ? current.filter((item) => item !== index) : [...current, index])
   }
 
   function blowCandles() {
     if (!wishMade || litCandles.length < 5) return
-    playEffect('blow')
     setCandlesBlown(true)
     setMicStatus('')
   }
@@ -332,25 +286,6 @@ function App() {
     window.setTimeout(() => setBottleLetter(true), 1100)
   }
 
-  function toggleMusic() {
-    const audio = audioRef.current
-    if (!audio || !musicSource) {
-      setShowMusic(true)
-      return
-    }
-    if (playing) {
-      audio.pause()
-      setPlaying(false)
-    } else {
-      void audio.play().then(() => setPlaying(true)).catch(() => setShowMusic(true))
-    }
-  }
-
-  function showNextPhoto(delta: number) {
-    if (lightbox === null || photos.length === 0) return
-    setLightbox((lightbox + delta + photos.length) % photos.length)
-  }
-
   function startKnifeDrag(event: PointerEvent<HTMLButtonElement>) {
     event.currentTarget.setPointerCapture(event.pointerId)
     cakeKnifeOrigin.current = event.clientX
@@ -362,7 +297,6 @@ function App() {
 
   function finishKnifeDrag(event: PointerEvent<HTMLButtonElement>) {
     if (cakeKnifeOrigin.current !== null && Math.abs(event.clientX - cakeKnifeOrigin.current) > 24) {
-      playEffect('cut')
       setCakeCut(true)
     }
     cakeKnifeOrigin.current = null
@@ -394,7 +328,6 @@ function App() {
         <nav className={menuOpen ? 'nav-links nav-open' : 'nav-links'} aria-label="Main navigation">
           {navLinks.map(([label, id]) => <button key={id} className={activeSection === id ? 'nav-link active' : 'nav-link'} onClick={() => scrollTo(id)}>{label}</button>)}
         </nav>
-        <button className="music-toggle" aria-label="Open music player" onClick={() => setShowMusic((show) => !show)}><Music2 size={16} /></button>
       </header>
 
       <main>
@@ -405,7 +338,7 @@ function App() {
             <h1>Happy Birthday,<br /><em>my beautiful {config.nickname}.</em></h1>
             <p className="hero-date">{birthdayLabel.split(' ')[0]} <span>·</span> {monthNames[config.birthday.month].toUpperCase()} <span>·</span> {birthdayNow.getFullYear()}</p>
             <p className="hero-description">Today is all about celebrating the beautiful person you are.</p>
-            <p className="tamil hero-tamil">இனிய பிறந்தநாள் வாழ்த்துக்கள், என் அழகான மிக்கு! ❤️<br />உன் வாழ்க்கை முழுவதும் மகிழ்ச்சியும் அன்பும் நிறைந்திருக்கட்டும்.</p>
+            <p className="tamil hero-tamil">இனிய பிறந்தநாள் வாழ்த்துக்கள், என் அழகான என்னவளே! ❤️<br />உன் வாழ்க்கை முழுவதும் மகிழ்ச்சியும் அன்பும் நிறைந்திருக்கட்டும்.</p>
             <div className="hero-actions">
               <button className="button button-primary" onClick={() => scrollTo('about')}>Explore your little world <ArrowDown size={16} /></button>
               <span className="birthday-count">{birthdayIsToday ? 'Today is your special day ♡' : `${daysUntil} days until ${birthdayLabel}`}</span>
@@ -413,8 +346,9 @@ function App() {
           </div>
           <div className="hero-art">
             <div className="hero-orbit orbit-one" /><div className="hero-orbit orbit-two" />
-            <div className="portrait-frame">
-              {portrait ? <img src={portrait} alt={`${config.name}, lovingly called ${config.nickname}`} /> : <div className="portrait-placeholder"><div className="placeholder-flower">✿</div><ImagePlus size={27} /><span>Your photo goes here</span><small>Only your original photo, just as it is</small><label className="upload-link">Add a photograph<input ref={fileInput} type="file" accept="image/*" onChange={choosePortrait} /></label></div>}
+            <div className="teddy-scene">
+              <TeddyPairArt />
+              <span className="teddy-note">a little love, just for you</span>
               <span className="frame-sparkle sparkle-a">✧</span><span className="frame-sparkle sparkle-b">✦</span>
             </div>
             <span className="floating-heart heart-a">♡</span><span className="floating-heart heart-b">✧</span><span className="floating-heart heart-c">♡</span>
@@ -465,7 +399,7 @@ function App() {
           <SectionHeading eyebrow="A NOTE THAT FOUND ITS WAY TO YOU" title={`A Little Message Just for You, ${config.nickname}...`} tamil="உனக்காக ஒரு சின்ன அன்புச் செய்தி..." />
           <div className="bottle-scene">
             <span className="bottle-star star-one">✦</span><span className="bottle-star star-two">✧</span><span className="bottle-star star-three">♡</span>
-            <button className={`bottle-button ${bottleOpen ? 'bottle-is-open' : ''}`} onClick={() => { if (!bottleOpen) { playEffect('bottle'); setBottleOpen(true); window.setTimeout(() => setBottleLetter(true), 1000) } }} aria-label={bottleOpen ? 'Bottle opened' : 'Open the message bottle'}>
+            <button className={`bottle-button ${bottleOpen ? 'bottle-is-open' : ''}`} onClick={() => { if (!bottleOpen) { setBottleOpen(true); window.setTimeout(() => setBottleLetter(true), 1000) } }} aria-label={bottleOpen ? 'Bottle opened' : 'Open the message bottle'}>
               <span className="bottle-cork" /><span className="bottle-neck" /><span className="bottle-glass"><span className="bottle-letter-roll">♡</span><span className="bottle-glint" /></span>
             </button>
             <p className="bottle-hint">{bottleOpen ? 'A little note, carried just for you' : 'Tap the bottle to find your little message'}</p>
@@ -496,12 +430,12 @@ function App() {
               {!candlesReady && !candlesBlown && <><h3>01 · Light the candles</h3><p>Tap each candle to light it one by one. Make all five glow!</p><div className="step-count">Candles lit <b>{litCandles.length} / 5</b></div></>}
               {candlesReady && !wishMade && !candlesBlown && <><h3>02 · Make a wish</h3><p>Close your eyes, {config.nickname}, and make your sweetest wish. ❤️</p><button className="button button-primary" onClick={() => setWishMade(true)}>I Made My Wish <Heart size={15} /></button></>}
               {wishMade && !candlesBlown && <><h3>03 · Blow the candles</h3><p className="dua-blessing">May Allah grant you everything that is good for you. Ameen.</p><div className="cake-action-row"><button className="button button-primary" onClick={blowCandles}>Blow the Candles <Sparkles size={15} /></button><button className="button button-outline" onClick={() => void listenForBlow()}><Mic size={15} /> Try microphone</button></div><small className="mic-note">Microphone is optional and only used if you choose it.</small>{micStatus && <p role="status" className="mic-status">{micStatus}</p>}</>}
-              {candlesBlown && !cakeCut && <><h3>04 · Cut a little slice</h3><p>Drag the little knife across the cake, or use the button below.</p><button className="button button-primary" onClick={() => { playEffect('cut'); setCakeCut(true) }}>Cut the Cake <Scissors size={15} /></button><button className="text-button knife-fallback" onClick={() => { playEffect('cut'); setCakeCut(true) }}>Tap to cut the cake <ArrowRight size={14} /></button></>}
-              {cakeCut && !celebrate && <><h3>05 · Your special day</h3><p>The sweetest slice for the sweetest person.</p><button className="button button-primary" onClick={() => { playEffect('celebrate'); setCelebrate(true) }}>Celebrate, {config.nickname}! <Heart size={15} /></button></>}
+              {candlesBlown && !cakeCut && <><h3>04 · Cut a little slice</h3><p>Drag the little knife across the cake, or use the button below.</p><button className="button button-primary" onClick={() => setCakeCut(true)}>Cut the Cake <Scissors size={15} /></button><button className="text-button knife-fallback" onClick={() => setCakeCut(true)}>Tap to cut the cake <ArrowRight size={14} /></button></>}
+              {cakeCut && !celebrate && <><h3>05 · Your special day</h3><p>The sweetest slice for the sweetest person.</p><button className="button button-primary" onClick={() => setCelebrate(true)}>Celebrate, {config.nickname}! <Heart size={15} /></button></>}
             </div>
           </div>
           <AnimatePresence>{celebrate && <motion.div className="celebration-card" initial={{ opacity: 0, scale: .94 }} animate={{ opacity: 1, scale: 1 }}>
-            <div className="celebration-stars">✦　✧　♡　✦</div><div className="confetti-burst" aria-hidden="true">{Array.from({ length: 18 }, (_, i) => <i key={i} style={{ '--i': i } as React.CSSProperties} />)}</div>{portrait && <img src={portrait} alt={`${config.nickname}, the birthday girl`} />}
+            <div className="celebration-stars">✦　✧　♡　✦</div><div className="confetti-burst" aria-hidden="true">{Array.from({ length: 18 }, (_, i) => <i key={i} style={{ '--i': i } as React.CSSProperties} />)}</div><TeddyPairArt />
             <h3>Happy Birthday, My {config.nickname}! <span>♥</span></h3><p className="tamil">இனிய பிறந்தநாள் வாழ்த்துக்கள், என் அவளுக்கு! ❤️</p>
             <span className="celebration-confetti">✦　✧　❀　♡　✦　✧</span>
           </motion.div>}</AnimatePresence>
@@ -515,23 +449,26 @@ function App() {
 
         <section className="letters-section section-pad">
           <SectionHeading eyebrow="FOR WHATEVER THE DAY BRINGS" title="Open When You Need a Little Love" />
-          <div className="envelope-grid">{letters.map((letter, index) => <button className="envelope-card" key={letter.title} onClick={() => { playEffect('letter'); setSelectedLetter(index) }}><span className="envelope-icon"><Mail size={27} /><span>♡</span></span><span className="envelope-title">{letter.title}</span><span className="envelope-action">Open your letter <ArrowRight size={13} /></span></button>)}</div>
+          <div className="envelope-grid">{letters.map((letter, index) => <button className="envelope-card" key={letter.title} onClick={() => setSelectedLetter(index)}><span className="envelope-icon"><Mail size={27} /><span>♡</span></span><span className="envelope-title">{letter.title}</span><span className="envelope-action">Open your letter <ArrowRight size={13} /></span></button>)}</div>
           <AnimatePresence>{selectedLetter !== null && <motion.div className="modal-backdrop" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={() => setSelectedLetter(null)}><motion.article className="letter-modal" initial={{ y: 25, scale: .96 }} animate={{ y: 0, scale: 1 }} exit={{ y: 20, scale: .97 }} onClick={(event) => event.stopPropagation()}><button className="modal-close" onClick={() => setSelectedLetter(null)} aria-label="Close letter"><X /></button><span className="letter-seal">♡</span><span className="eyebrow">A LITTLE NOTE FOR YOU</span><h3>{letters[selectedLetter].title}</h3><p>{letters[selectedLetter].message}</p><p className="script letter-sign">Always in your corner, {config.nickname} <Heart size={14} /></p><button className="button button-outline" onClick={() => setSelectedLetter(null)}>Tuck it away <Heart size={14} /></button></motion.article></motion.div>}</AnimatePresence>
         </section>
 
         <section className="universe-section">
           <span className="universe-nebula nebula-one" /><span className="universe-nebula nebula-two" />
           <span className="night-star nstar-one">✦</span><span className="night-star nstar-two">✧</span><span className="night-star nstar-three">·</span><span className="night-star nstar-four">✧</span><span className="night-star nstar-five">·</span>
-          <div className="crescent">☾</div><div className="universe-content"><span className="eyebrow">SOMEWHERE IN ALL THIS STARDUST</span><h2>Our Little Universe</h2><p className="universe-main">Two Different Hearts,<br />One Beautiful Journey.</p><p className="tamil">இரண்டு இதயங்கள், ஒரு அழகான பயணம்.</p><div className="star-connection"><span className="person-star">✦</span><i /><span className="person-star">✦</span></div><p className="universe-caption">Of all the stars, I’m glad our paths found each other.</p></div>
+          <div className="crescent">☾</div><div className="universe-content"><span className="eyebrow">SOMEWHERE IN ALL THIS STARDUST</span><h2>Our Little Universe</h2><p className="universe-main">Two Different Hearts,<br />One Beautiful Journey.</p><p className="tamil">இரண்டு இதயங்கள், ஒரு அழகான பயணம்.</p><CoupleSilhouette /><div className="star-connection"><span className="person-star">✦</span><i /><span className="person-star">✦</span></div><p className="universe-caption">Of all the stars, I’m glad our paths found each other.</p></div>
         </section>
 
         <section id="memories" className="memories-section section-pad section-anchor">
           <SectionHeading eyebrow="ONLY THE MOMENTS YOU CHOOSE" title="Our Little Collection of Memories" />
-          <p className="section-intro">Add the photographs that mean something to you. No memories are made up here. <span>♡</span></p>
-          <label className="button button-outline upload-photos"><ImagePlus size={16} /> Add photographs<input type="file" accept="image/*" multiple onChange={choosePhotos} /></label>
-          {photos.length === 0 ? <div className="empty-gallery"><div className="empty-camera"><ImagePlus size={27} /></div><h3>Your little scrapbook starts here</h3><p>Add your favourite photos of her, you, or the two of you together.<br />You can add a caption to every picture, too.</p><button className="text-button" onClick={() => document.getElementById('photo-upload')?.click()}>Choose photos <ArrowRight size={14} /></button><input id="photo-upload" className="visually-hidden" type="file" accept="image/*" multiple onChange={choosePhotos} /></div>
-            : <div className="photo-grid">{photos.map((photo, index) => <article className={`polaroid polaroid-${index % 4}`} key={photo.id}><button className="photo-open" onClick={() => setLightbox(index)} aria-label={`Open photo ${index + 1}`}><img src={photo.src} alt={`Personal memory ${index + 1}`} loading="lazy" /></button><input aria-label={`Caption for photo ${index + 1}`} placeholder="Write a little caption..." value={photo.caption} onChange={(event) => setPhotos((current) => current.map((item) => item.id === photo.id ? { ...item, caption: event.target.value } : item))} /></article>)}</div>}
-          <AnimatePresence>{lightbox !== null && photos[lightbox] && <motion.div className="modal-backdrop photo-modal-backdrop" initial={{ opacity: 0 }} animate={{ opacity: 1 }} exit={{ opacity: 0 }} onClick={() => setLightbox(null)}><button className="modal-close photo-close" onClick={() => setLightbox(null)} aria-label="Close photo"><X /></button><button className="photo-nav prev-photo" onClick={(event) => { event.stopPropagation(); showNextPhoto(-1) }} aria-label="Previous photo"><ArrowLeft /></button><motion.div className="lightbox-photo" onClick={(event) => event.stopPropagation()}><img src={photos[lightbox].src} alt={photos[lightbox].caption || `Personal memory ${lightbox + 1}`} /><p>{photos[lightbox].caption || 'A little moment to keep ♡'}</p></motion.div><button className="photo-nav next-photo" onClick={(event) => { event.stopPropagation(); showNextPhoto(1) }} aria-label="Next photo"><ArrowRight /></button></motion.div>}</AnimatePresence>
+          <p className="section-intro">No photographs or made-up memories here—just a little space for the moments that are yours to keep. <span>♡</span></p>
+          <div className="memory-scrapbook">
+            <div className="memory-tape" />
+            <TeddyPairArt />
+            <p className="script">A story still being written</p>
+            <p>Your memories are personal. This little scrapbook stays yours to fill in your own heart.</p>
+            <span className="memory-flourish">✦　♡　✦</span>
+          </div>
         </section>
 
         <section className="timeline-section section-pad">
@@ -546,7 +483,7 @@ function App() {
 
         <section id="letter" className="love-letter-section section-pad section-anchor">
           <SectionHeading eyebrow="A FEW WORDS FROM MY HEART" title="A Letter From My Heart to You..." />
-          <button className={`big-envelope ${letterOpen ? 'envelope-open' : ''}`} onClick={() => { if (!letterOpen) playEffect('letter'); setLetterOpen((open) => !open) }} aria-expanded={letterOpen}><span className="big-envelope-back" /><span className="big-envelope-paper"><BookHeart size={26} /><span>A letter for my {config.nickname}</span><span className="script">with all my love</span></span><span className="big-envelope-flap" /><span className="wax-seal">{letterOpen ? '♡' : 'M'}</span><span className="envelope-hint">{letterOpen ? 'The seal is open. Your letter is below.' : 'Tap the wax seal to open your letter'}</span></button>
+          <button className={`big-envelope ${letterOpen ? 'envelope-open' : ''}`} onClick={() => setLetterOpen((open) => !open)} aria-expanded={letterOpen}><span className="big-envelope-back" /><span className="big-envelope-paper"><BookHeart size={26} /><span>A letter for my {config.nickname}</span><span className="script">with all my love</span></span><span className="big-envelope-flap" /><span className="wax-seal">{letterOpen ? '♡' : 'M'}</span><span className="envelope-hint">{letterOpen ? 'The seal is open. Your letter is below.' : 'Tap the wax seal to open your letter'}</span></button>
           <AnimatePresence>{letterOpen && <motion.article className="heart-letter" initial={{ opacity: 0, y: 18 }} animate={{ opacity: 1, y: 0 }}><div className="paper-corners">✿ <span>✿</span></div>          <TypewriterText className="letter-body" text={loveLetter} /><hr /><TypewriterText className="tamil tamil-letter" text={tamilLetter} /><p className="script letter-sign">With all my love, always <Heart size={15} /></p></motion.article>}</AnimatePresence>
         </section>
 
@@ -566,7 +503,7 @@ function App() {
           <button className="final-reveal-button" onClick={() => setFinalRevealed((value) => !value)}><span>One More Surprise...</span><Heart size={17} fill="currentColor" /><span className="final-reveal-hint">{finalRevealed ? 'Your birthday letter is open' : 'Tap to see what’s waiting'}</span></button>
           <AnimatePresence>{finalRevealed && <motion.div className="final-letter" initial={{ opacity: 0, y: 28, scale: .98 }} animate={{ opacity: 1, y: 0, scale: 1 }} exit={{ opacity: 0, y: 15 }}>
             <span className="final-heart">♡</span>
-            {portrait ? <img src={portrait} alt={`A portrait of ${config.name}, my ${config.nickname}`} /> : <div className="final-photo-empty"><ImagePlus size={23} /><span>Your photo can go here</span><button onClick={() => scrollTo('home')}>Add a photo above</button></div>}
+            <TeddyPairArt />
             <div className="final-message"><p className="script">My Beautiful {config.nickname},</p><p>If I could give you one thing for your birthday, it would be the ability to see yourself through my eyes.</p><p>You would understand how special, beautiful, and precious you are.</p><p>I hope your life is always filled with happiness, peace, love, and countless blessings.</p><p>Happy Birthday once again, my {config.nickname}. You deserve all the beautiful things life has to offer.</p><p className="script">I love you. <span>♥</span></p>
               <p className="tamil">என் அழகான ஹிஜாபி,<br /><br />இந்தப் பிறந்தநாளுக்கு என்னால் உனக்கு ஒரு விஷயம் பரிசாகக் கொடுக்க முடிந்தால், என் பார்வையில் நீ எப்படி இருக்கிறாய் என்பதை உனக்குக் காட்டுவேன்.<br /><br />அப்போதுதான் நீ எவ்வளவு அழகானவள், சிறப்பானவள், மதிப்புமிக்கவள் என்பதை உணர்வாய்.<br /><br />உன் வாழ்க்கை எப்போதும் மகிழ்ச்சி, அமைதி, அன்பு மற்றும் எண்ணற்ற நன்மைகளால் நிறைந்திருக்கட்டும்.<br /><br />மீண்டும் ஒருமுறை இனிய பிறந்தநாள் வாழ்த்துக்கள், என் அவளுக்கு.<br /><br />உனக்குத் தகுதியான எல்லா அழகான விஷயங்களும் உன் வாழ்க்கையில் கிடைக்கட்டும்.<br /><br />I love you. ❤️</p></div>
           </motion.div>}</AnimatePresence>
@@ -586,19 +523,7 @@ function App() {
         </section>
       </main>
 
-      <div className="floating-controls"><button className="music-fab" onClick={toggleMusic} aria-label={playing ? 'Pause music' : 'Play music'}>{playing ? <Pause size={17} /> : <Music2 size={17} />}</button><button className="to-top" onClick={() => scrollTo('home')} aria-label="Back to top"><ArrowUp size={17} /></button></div>
-
-      {showMusic && <div className="music-panel"><button className="modal-close" onClick={() => setShowMusic(false)} aria-label="Close music player"><X size={17} /></button><span className="eyebrow">A LITTLE SOUNDTRACK</span><h3><AudioLines size={17} /> Music for your little world</h3>
-        <div className="music-controls"><button className="button button-primary" onClick={toggleMusic} disabled={!musicSource}>{playing ? <Pause size={15} /> : <Play size={15} />}{playing ? 'Pause' : 'Play'}</button><button className="volume-button" onClick={() => setMuted((value) => !value)} aria-label={muted ? 'Unmute music' : 'Mute music'}>{muted ? <VolumeX size={17} /> : <Volume2 size={17} />}</button><input aria-label="Music volume" type="range" min="0" max="1" step="0.05" value={volume} onChange={(event) => setVolume(Number(event.target.value))} /></div>
-        <input aria-label="Music progress" className="music-progress" type="range" min="0" max="100" step="0.1" value={musicProgress} onChange={(event) => { setMusicProgress(Number(event.target.value)); if (audioRef.current?.duration) audioRef.current.currentTime = (Number(event.target.value) / 100) * audioRef.current.duration }} />
-        <button className="sound-effects-toggle" aria-pressed={soundEffects} onClick={() => setSoundEffects((enabled) => !enabled)}><AudioLines size={14} /> {soundEffects ? 'Soft sound effects are on' : 'Enable soft sound effects'} <span>{soundEffects ? 'On' : 'Off'}</span></button>
-        <label className="audio-upload">Upload background music<input type="file" accept="audio/*" onChange={(event) => handleAudio(event, 'music')} /></label>
-        <label className="audio-upload">Add a personal voice recording<input type="file" accept="audio/*" onChange={(event) => handleAudio(event, 'voice')} /></label>
-        {voiceSource && <button className="text-button voice-play" onClick={() => { if (voiceRef.current?.paused) void voiceRef.current.play(); else voiceRef.current?.pause() }}><Mic size={14} /> Play your voice note</button>}
-        {!musicSource && <p className="audio-note">Audio stays quiet until you choose to play it.</p>}
-        <audio ref={audioRef} src={musicSource || undefined} onTimeUpdate={() => { if (audioRef.current?.duration) setMusicProgress((audioRef.current.currentTime / audioRef.current.duration) * 100) }} onEnded={() => setPlaying(false)} />
-        <audio ref={voiceRef} src={voiceSource || undefined} />
-      </div>}
+      <div className="floating-controls"><button className="to-top" onClick={() => scrollTo('home')} aria-label="Back to top"><ArrowUp size={17} /></button></div>
     </div>
   </>
 }

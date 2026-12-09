@@ -608,3 +608,34 @@ body { color: var(--chocolate); }
   .skip-intro { bottom: 8px; }
   .nav-links { max-height: calc(100dvh - 60px); }
 }
+
+.teddy-scene { position: relative; z-index: 1; display: flex; width: min(100%, 360px); min-height: 420px; flex-direction: column; justify-content: center; align-items: center; overflow: visible; }
+.teddy-scene::before { content: ''; position: absolute; z-index: -1; top: 12%; left: 8%; width: 84%; aspect-ratio: 1; border-radius: 50%; background: radial-gradient(circle, #c8b6e244 0%, #d8a0a822 48%, transparent 72%); }
+.teddy-pair-art { display: block; width: min(100%, 350px); height: auto; overflow: visible; filter: drop-shadow(0 13px 15px #59483f24); animation: teddy-float 5s ease-in-out infinite; }
+.teddy-left { transform-origin: 112px 280px; animation: teddy-sway 4.5s ease-in-out infinite; }
+.teddy-right { transform-origin: 248px 280px; animation: teddy-sway 4.5s ease-in-out -2.25s infinite; }
+.teddy-note { z-index: 2; margin-top: -28px; color: #59406e; font: 17px var(--script); text-align: center; }
+.teddy-note::before, .teddy-note::after { content: '♡'; padding: 0 7px; color: #a47764; font: 12px var(--serif); }
+.couple-silhouette { display: block; width: min(340px, 88vw); height: auto; margin: 14px auto -4px; filter: drop-shadow(0 8px 18px #180f2b44); animation: couple-glow 4s ease-in-out infinite; }
+.memory-scrapbook { position: relative; width: min(100%, 540px); min-height: 310px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 7px; margin: 26px auto 0; padding: 28px 28px 24px; border: 1px solid #e6d9cd; background: linear-gradient(145deg, #fffdf8, #f2ecf5); box-shadow: 0 18px 48px #6b422f16; transform: rotate(-.6deg); }
+.memory-scrapbook .teddy-pair-art { width: 180px; }
+.memory-scrapbook > .script { margin: 0; color: #59406e; font-size: 25px; }
+.memory-scrapbook > p:not(.script) { max-width: 370px; margin: 0; color: #6b5549; font: 16px/1.5 var(--letter); }
+.memory-tape { position: absolute; top: -10px; left: 50%; width: 82px; height: 22px; background: #c8b6e288; transform: translateX(-50%) rotate(-2deg); }
+.memory-flourish { margin-top: 6px; color: #76518b; font-size: 13px; letter-spacing: 7px; }
+.celebration-card > .teddy-pair-art { width: 145px; margin: 4px auto 0; }
+.final-letter > .teddy-pair-art { width: 170px; margin: 0 auto 17px; }
+
+@keyframes teddy-float { 0%, 100% { transform: translateY(0); } 50% { transform: translateY(-5px); } }
+@keyframes teddy-sway { 0%, 100% { rotate: -1deg; } 50% { rotate: 1deg; } }
+@keyframes couple-glow { 0%, 100% { filter: drop-shadow(0 8px 18px #180f2b44); } 50% { filter: drop-shadow(0 8px 24px #d8a0a866); } }
+
+@media (max-width: 720px) {
+  .teddy-scene { width: min(100%, 330px); min-height: 365px; }
+  .teddy-pair-art { width: min(100%, 310px); }
+  .teddy-note { margin-top: -24px; font-size: 16px; }
+  .memory-scrapbook { min-height: 280px; padding: 23px 18px 20px; }
+  .memory-scrapbook .teddy-pair-art { width: 160px; }
+  .memory-scrapbook > p:not(.script) { font-size: 15px; }
+  .final-letter > .teddy-pair-art { width: 145px; }
+}

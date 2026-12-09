@@ -20,6 +20,5 @@ The Vercel build configuration is in [`vercel.json`](./vercel.json). Vercel runs
 ## Personalize
 
 - Update her name, nickname, birthday, and initial timeline entries in [`src/config.ts`](./src/config.ts).
-- Use the photo controls in the hero and memories section to add original photographs and editable captions. Photos, timeline additions, and uploaded audio remain in the current browser session; no server or external storage is used.
 - Add timeline moments using the on-page form. No dates or memories are prefilled.
-- Background music and voice recordings are user-selected and only play after an explicit action. Optional sound effects can be enabled in the music panel.
+- The hero and scrapbook use original decorative illustrations; photo and music upload controls are intentionally not included.
