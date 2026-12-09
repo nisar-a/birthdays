@@ -13,6 +13,10 @@ Open the local URL printed by Vite (usually `http://localhost:5173`). Stop the s
 
 Rollup uses its WebAssembly build because Windows Application Control blocks the native Rollup module on some machines.
 
+## Deploy to Vercel
+
+The Vercel build configuration is in [`vercel.json`](./vercel.json). Vercel runs on Linux, so its commands use `npm`, not the Windows-only `npm.cmd`.
+
 ## Personalize
 
 - Update her name, nickname, birthday, and initial timeline entries in [`src/config.ts`](./src/config.ts).
