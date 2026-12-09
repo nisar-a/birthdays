@@ -59,7 +59,7 @@ Thank you for being you, ${config.nickname}.
 
 With all my love. ❤️`
 
-const tamilLetter = `என் அன்பான மிக்கு,
+const tamilLetter = `என் அன்பான என் அவளுக்காக,
 
 உன் பிறந்தநாளுக்காக ஏதாவது வித்தியாசமாக உருவாக்க வேண்டும் என்று நினைத்தேன். நீ திறந்து பார்த்து ரசிக்கக்கூடிய, உனக்கு எவ்வளவு முக்கியமானவள் என்பதை நினைவூட்டக்கூடிய ஒரு சின்ன உலகம்.
 
@@ -472,7 +472,7 @@ function App() {
           </div>
           <AnimatePresence>{bottleLetter && <motion.article className="bottle-letter" initial={{ opacity: 0, y: 28, rotate: -2 }} animate={{ opacity: 1, y: 0, rotate: 0 }} exit={{ opacity: 0, y: 14 }}>
             <span className="letter-stamp">♡</span><TypewriterText className="bottle-copy" text={`My Dear ${config.nickname},\n\nIf this little bottle could carry all my feelings, it would never be big enough.\n\nI just want you to know that your happiness, your beautiful heart, and your lovely smile mean so much to me.\n\nNo matter how ordinary a day feels, having you in my life makes it a little more beautiful.\n\nAlways keep smiling, ${config.nickname}. ❤️`} />
-            <TypewriterText className="tamil" text={'என் அன்பான மிக்கு,\n\nஇந்தச் சின்ன பாட்டிலுக்குள் என் அன்பு முழுவதையும் வைக்க முடிந்தால், அது நிச்சயம் போதாது.\n\nஉன் மகிழ்ச்சியும், அழகான மனமும், சிரிப்பும் எனக்கு மிகவும் முக்கியம்.\n\nஎப்போதும் இப்படியே அழகாகச் சிரித்துக்கொண்டே இரு, மி. ❤️'} />
+            <TypewriterText className="tamil" text={'என் அன்பான மிக்கு,\n\nஇந்தச் சின்ன பாட்டிலுக்குள் என் அன்பு முழுவதையும் வைக்க முடிந்தால், அது நிச்சயம் போதாது.\n\nஉன் மகிழ்ச்சியும், அழகான மனமும், சிரிப்பும் எனக்கு மிகவும் முக்கியம்.\n\nஎப்போதும் இப்படியே அழகாகச் சிரித்துக்கொண்டே இரு, மி!!!. ❤️'} />
             <button className="text-button replay-button" onClick={replayBottle}><Sparkles size={14} /> Let me read it again</button>
           </motion.article>}</AnimatePresence>
         </section>
@@ -502,7 +502,7 @@ function App() {
           </div>
           <AnimatePresence>{celebrate && <motion.div className="celebration-card" initial={{ opacity: 0, scale: .94 }} animate={{ opacity: 1, scale: 1 }}>
             <div className="celebration-stars">✦　✧　♡　✦</div><div className="confetti-burst" aria-hidden="true">{Array.from({ length: 18 }, (_, i) => <i key={i} style={{ '--i': i } as React.CSSProperties} />)}</div>{portrait && <img src={portrait} alt={`${config.nickname}, the birthday girl`} />}
-            <h3>Happy Birthday, My {config.nickname}! <span>♥</span></h3><p className="tamil">இனிய பிறந்தநாள் வாழ்த்துக்கள், என் மிக்கு! ❤️</p>
+            <h3>Happy Birthday, My {config.nickname}! <span>♥</span></h3><p className="tamil">இனிய பிறந்தநாள் வாழ்த்துக்கள், என் அவளுக்கு! ❤️</p>
             <span className="celebration-confetti">✦　✧　❀　♡　✦　✧</span>
           </motion.div>}</AnimatePresence>
         </section>
@@ -568,7 +568,7 @@ function App() {
             <span className="final-heart">♡</span>
             {portrait ? <img src={portrait} alt={`A portrait of ${config.name}, my ${config.nickname}`} /> : <div className="final-photo-empty"><ImagePlus size={23} /><span>Your photo can go here</span><button onClick={() => scrollTo('home')}>Add a photo above</button></div>}
             <div className="final-message"><p className="script">My Beautiful {config.nickname},</p><p>If I could give you one thing for your birthday, it would be the ability to see yourself through my eyes.</p><p>You would understand how special, beautiful, and precious you are.</p><p>I hope your life is always filled with happiness, peace, love, and countless blessings.</p><p>Happy Birthday once again, my {config.nickname}. You deserve all the beautiful things life has to offer.</p><p className="script">I love you. <span>♥</span></p>
-              <p className="tamil">என் அழகான மிக்கு,<br /><br />இந்தப் பிறந்தநாளுக்கு என்னால் உனக்கு ஒரு விஷயம் பரிசாகக் கொடுக்க முடிந்தால், என் பார்வையில் நீ எப்படி இருக்கிறாய் என்பதை உனக்குக் காட்டுவேன்.<br /><br />அப்போதுதான் நீ எவ்வளவு அழகானவள், சிறப்பானவள், மதிப்புமிக்கவள் என்பதை உணர்வாய்.<br /><br />உன் வாழ்க்கை எப்போதும் மகிழ்ச்சி, அமைதி, அன்பு மற்றும் எண்ணற்ற நன்மைகளால் நிறைந்திருக்கட்டும்.<br /><br />மீண்டும் ஒருமுறை இனிய பிறந்தநாள் வாழ்த்துக்கள், என் மிக்கு.<br /><br />உனக்குத் தகுதியான எல்லா அழகான விஷயங்களும் உன் வாழ்க்கையில் கிடைக்கட்டும்.<br /><br />I love you. ❤️</p></div>
+              <p className="tamil">என் அழகான ஹிஜாபி,<br /><br />இந்தப் பிறந்தநாளுக்கு என்னால் உனக்கு ஒரு விஷயம் பரிசாகக் கொடுக்க முடிந்தால், என் பார்வையில் நீ எப்படி இருக்கிறாய் என்பதை உனக்குக் காட்டுவேன்.<br /><br />அப்போதுதான் நீ எவ்வளவு அழகானவள், சிறப்பானவள், மதிப்புமிக்கவள் என்பதை உணர்வாய்.<br /><br />உன் வாழ்க்கை எப்போதும் மகிழ்ச்சி, அமைதி, அன்பு மற்றும் எண்ணற்ற நன்மைகளால் நிறைந்திருக்கட்டும்.<br /><br />மீண்டும் ஒருமுறை இனிய பிறந்தநாள் வாழ்த்துக்கள், என் அவளுக்கு.<br /><br />உனக்குத் தகுதியான எல்லா அழகான விஷயங்களும் உன் வாழ்க்கையில் கிடைக்கட்டும்.<br /><br />I love you. ❤️</p></div>
           </motion.div>}</AnimatePresence>
           {finalRevealed && <button className="button button-light" onClick={() => scrollTo('signature')}>Turn the last page <ArrowDown size={15} /></button>}
         </section>
